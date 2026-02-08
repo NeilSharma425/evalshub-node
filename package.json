@@ -1,0 +1,28 @@
+{
+  "name": "evalshub",
+  "version": "0.1.0",
+  "description": "EvalsHub SDK for automatic tracing of OpenAI and other LLM calls",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/evalshub/evalshub-node.git"
+  },
+  "keywords": ["evalshub", "openai", "tracing", "observability", "llm", "eval"],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "openai": ">=4.0.0"
+  },
+  "devDependencies": {
+    "openai": "^4.52.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
